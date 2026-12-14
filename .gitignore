@@ -1,0 +1,9 @@
+logs/
+*.log
+.env
+*.tmp
+snapdragon/mi_unlock_oficial/
+snapdragon/platform-tools/
+mediatek/file/
+mediatek/Driver/
+mediatek/*.msi
